@@ -1,4 +1,4 @@
-# Welcome to the Python in a feathered boa wiki!
+# Python in a feathered boa wiki
 
 ![Python-in-a-boa](https://github.com/OgJAkFy8/feathered-boa/blob/main/repofiles/PythoninaBoa-300.png)
 
