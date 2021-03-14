@@ -13,11 +13,11 @@ Get a list of the public repositories in a user's Github account.
   Run the program 
   Select the output format, based on the menu options.
   - 1: 'Markdown Name w/Link' 
-    - [amazing](https://github.com/OgJAkFy8/amazing) 
+    - EXAMPLE: [amazing](https://github.com/OgJAkFy8/amazing) 
   - 2: 'Project Name'
-    - amazing 
+    - EXAMPLE: amazing 
   - 3: 'Project URL' 
-    - https://github.com/OgJAkFy8/amazing 
+    - EXAMPLE: https://github.com/OgJAkFy8/amazing 
   - 4: 'Project Name and URL' 
-    - amazing : https://github.com/OgJAkFy8/amazing 
+    - EXAMPLE: amazing : https://github.com/OgJAkFy8/amazing 
  
