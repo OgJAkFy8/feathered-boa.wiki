@@ -1,7 +1,7 @@
 # Python in a feathered boa wiki
 
 <p align="center">
-  <img src="https://github.com/OgJAkFy8/feathered-boa/blob/main/repofiles/PythoninaBoa-300.png" />
+  <img src="https://github.com/OgJAkFy8/feathered-boa/blob/main/.repofiles/PythoninaBoa-300.png" />
 </p>
 
 * This is a python collection of:
