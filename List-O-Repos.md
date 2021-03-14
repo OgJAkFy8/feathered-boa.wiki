@@ -1,15 +1,15 @@
 Get a list of the public repositories in a user's Github account.
 [List-O-Repos](https://github.com/OgJAkFy8/feathered-boa/blob/main/programs/get-ListofRepos.py)
 
-## Uses Python v3
+### Uses Python v3
   The program uses a the **requests** module to call the Github API.  The output is based on the menu item selected which is pasted to the clipboard.
 
-## Modules Required
+### Modules Required
   The following modules need to be imported.
   1. requests
   1. pyperclip
 
-## Usage
+### Usage
   Run the program 
   Select the output format, based on the menu options.
   - 1: 'Markdown Name w/Link' 
