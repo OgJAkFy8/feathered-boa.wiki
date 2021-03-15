@@ -2,8 +2,9 @@
 [Find-TextInFile](https://github.com/OgJAkFy8/feathered-boa/tree/main/Find-TextInFile) are simple programs to search for text in a file.  Either by using them as is or adding to a larger program.  
 
 ### List Output 
-Search for the given string in file and return lines containing that string, along with line numbers. 
-The output is a list of tuples 
+- Search for the given string in file and return lines containing that string, along with line numbers. 
+- The output is a list of tuples 
+- [List-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Find-TextInFile/List-TextInFile.py) - List 
  
 #### OUTPUT 
 ``` 
@@ -15,7 +16,8 @@ Searching for: "Victory" in file "Example.txt".
 ***
 
 ### Bool Output 
-Search for the given string in file and return a True or False  
+- Search for the given string in file and return a True or False  
+- [Test-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Find-TextInFile/Test-TextInFile.py) - Bool 
 
 #### OUTPUT 
 ``` 
