@@ -1,5 +1,5 @@
 Get a list of the public repositories in a user's Github account.
-[List-O-Repos](https://github.com/OgJAkFy8/feathered-boa/blob/main/programs/get-ListofRepos.py)
+[Get-ListOfRepositories](https://github.com/OgJAkFy8/feathered-boa/tree/main/Get-ListOfRepositories)
 
 ### Uses Python v3
   The program uses a the **requests** module to call the Github API.  The output is based on the menu item selected which is pasted to the clipboard.
