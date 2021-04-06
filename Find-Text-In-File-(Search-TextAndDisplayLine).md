@@ -1,5 +1,6 @@
 ![Search For Text GUI window](https://github.com/OgJAkFy8/feathered-boa/blob/main/.repofiles/SearchForText.png) 
-Search-TextAndDisplayLine.pyw
+
+Search-TextAndDisplayLine.pyw 
 
 ## Search a file for a string 
 [Search-TextAndDisplayLine](https://github.com/OgJAkFy8/feathered-boa/tree/main/Find-TextInFile) is like the [Find-Text-In-File](https://github.com/OgJAkFy8/feathered-boa/wiki/Find-Text-In-File) version, but with a GUI windows for entering the filename and search string.  
