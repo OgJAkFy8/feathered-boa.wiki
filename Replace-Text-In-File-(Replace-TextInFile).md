@@ -1,6 +1,9 @@
 ## Search a file for a string and replace it 
 [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile-GUI/Replace-TextInFile.pyw) is like the [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile.py) version, but with a GUI windows for entering the filename and search and replace string.
 
+**NOTE:** _This does not handle "Tabs" like the console version._ 
+If you need to replace a tab or newline, use [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile.py)
+
 ### Search and Replace 
 - Search for the given string in file and replace that string with something else. 
 - The original file is left intact and a new file is created with a timestamp to the second, for multiple testing
@@ -8,45 +11,30 @@
 ***
  
 #### INPUT 
-- File formatting is a number a TAB and a number.
+- The "Example" file formatting is a comma-delimited text file.
 ``` 
-0.04	1
-0.05	2
+open,BeverageId,Served,TASTE,BEER_NAME,BREWERY_NAME,STYLE,ABV,LOCATION_CITY,STATE_COUNTRY,close
+(',1,On Tap,Light & Crisp,Big Wave, Kona Brewing,American Blonde Ale,4.40%,Honolulu, HI,)
+(',2,On Tap,Light & Crisp,Blue Moon, Molson-Coors,Belgian Witbier,5.40%,Golden, CO,)
+(',3,On Tap,Light & Crisp,Bud Light, Anheuser-Busch,American Light Lager,4.20%,St. Louis, MO,)
+
 ``` 
 
 #### INPUT variables
-- In the program change the following lines (4,5,6) to your needs
-- We want to replace the TAB with a NEWLINE and a where statement.  
+![Search And Replace filled out](https://github.com/OgJAkFy8/feathered-boa/blob/main/.repofiles/SearchAndReplaceFilledout.png)
 
-``` 
-Input_file = 'Example.txt'              # Filename
-replace_what = "\t"                     # Search for a TAB
-replace_with = "\n WHERE BeverageId "   # Replace it with a NEWLINE and WHERE BeverageId
 
-``` 
-
-#### OUTPUT to console
-- This was mostly added to help with the documentation, but it does serve as a sanity check. 
-- Admittedly, it is a little difficult to read with the "TAB" and "NEWLINE". 
-``` 
-Searching for: "	" in file "Example.txt" and replacing it with "
- WHERE BeverageId ".
-
-New file: Example-154149.txt
-``` 
-
-#### RESULT in new file
+#### OUTPUT to new file
 - The console will display the new filename: Example-154149.txt
-- This is what the new file looks like after the replacement has been completed.
-``` 
-0.04
- WHERE BeverageId 1
-0.05
- WHERE BeverageId 2
 
-``` 
+**Before:**  
+![Before search and replace](https://github.com/OgJAkFy8/feathered-boa/blob/main/.repofiles/SearchAndReplaceBefore.png)  
+
+**After:**  
+![After search and replace](https://github.com/OgJAkFy8/feathered-boa/blob/main/.repofiles/SearchAndReplaceAfter.png)  
+
 
 ***
 
 #### LINKS
-- [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile.py) Search and Replace 
+- [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile-GUI/Replace-TextInFile.pyw) Search and Replace - GUI
