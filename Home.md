@@ -8,7 +8,7 @@
   * small scripts 
   * programs 
   * functions   
-* To accessorize your tasks at work and home to make you look marvelous.  
+* To accessorize your tasks to make you look marvelous.  
 * There will be wiki pages for each tool 
 
 
