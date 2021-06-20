@@ -7,8 +7,8 @@
 #### Text version, that can be edited or used in a larger file
 - [List-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Find-TextInFile/List-TextInFile.py) - Text 
 #### GUI version that can be run by itself
-- [Find-TextInFile-GUI](https://github.com/OgJAkFy8/feathered-boa/blob/main/Find-TextInFile/List-TextInFile-GUI.pyw) - GUI
-- [Instructions](https://github.com/OgJAkFy8/feathered-boa/wiki/Find-Text-In-File-(GUI))
+- [Find-TextInFile-GUI](https://github.com/OgJAkFy8/feathered-boa/blob/main/Find-TextInFile/List-TextInFile-GUI.pyw) - Code
+- [Find-TextInFile-GUI Wiki](https://github.com/OgJAkFy8/feathered-boa/wiki/Find-Text-In-File-(GUI)) - Instructions
  
 #### OUTPUT 
 ``` 
