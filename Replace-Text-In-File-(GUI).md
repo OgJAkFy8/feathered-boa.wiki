@@ -1,5 +1,5 @@
 ## Search a file for a string and replace it 
-[Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile-GUI/Replace-TextInFile.pyw) is like the [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile.py) version, but with a GUI windows for entering the filename and search and replace string.
+[Replace-TextInFile-GUI](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile-GUI.pyw) is like the [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile.py) version, but with a GUI windows for entering the filename and search and replace string.
 
 **NOTE:** _This does not handle "Tabs" like the console version._ 
 If you need to replace a tab or newline, use [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile.py)
@@ -37,4 +37,5 @@ open,BeverageId,Served,TASTE,BEER_NAME,BREWERY_NAME,STYLE,ABV,LOCATION_CITY,STAT
 ***
 
 #### LINKS
-- [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile-GUI/Replace-TextInFile.pyw) Search and Replace - GUI
+- [Code](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile-GUI.pyw) Search and Replace - GUI
+- 
