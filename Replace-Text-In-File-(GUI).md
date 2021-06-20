@@ -1,4 +1,4 @@
-## Search a file for a string and replace it 
+## Search a string in a file then replace it 
 [Replace-TextInFile-GUI](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile-GUI.pyw) is like the [Replace-TextInFile](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile.py) version, but with a GUI windows for entering the filename and search and replace string.
 
 **NOTE:** _This does not handle "Tabs" like the console version._ 
@@ -38,4 +38,3 @@ open,BeverageId,Served,TASTE,BEER_NAME,BREWERY_NAME,STYLE,ABV,LOCATION_CITY,STAT
 
 #### LINKS
 - [Code](https://github.com/OgJAkFy8/feathered-boa/blob/main/Replace-TextInFile/Replace-TextInFile-GUI.pyw) Search and Replace - GUI
-- 
