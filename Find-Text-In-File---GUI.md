@@ -3,7 +3,7 @@
 Search-TextAndDisplayLine.pyw 
 
 ## Search a file for a string 
-[Search-TextAndDisplayLine](https://github.com/OgJAkFy8/feathered-boa/tree/main/Find-TextInFile) is like the [Find-Text-In-File](https://github.com/OgJAkFy8/feathered-boa/wiki/Find-Text-In-File) version, but with a GUI windows for entering the filename and search string.  
+[Find-TextInFile-GUI](https://github.com/OgJAkFy8/feathered-boa/tree/main/Find-TextInFile) is like the [Find-Text-In-File](https://github.com/OgJAkFy8/feathered-boa/wiki/Find-Text-In-File) version, but with a GUI windows for entering the filename and search string.  
 
 
 #### OUTPUT - Console 
@@ -22,5 +22,5 @@ New file: Example-060026x.txt
 *** 
 
 #### LINKS
-- [Search-TextAndDisplayLine](https://github.com/OgJAkFy8/feathered-boa/blob/main/Find-TextInFile-GUI/Search-TextAndDisplayLine.pyw) - Find Text In File - GUI
+- [Find-TextInFile-GUI](https://github.com/OgJAkFy8/feathered-boa/blob/main/Find-TextInFile/Find-TextInFile-GUI.pyw) - Find Text In File - GUI
 
