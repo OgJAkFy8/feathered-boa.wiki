@@ -27,8 +27,8 @@ username = input("Enter the github username: ")
   - Modify the username variable:
 username - This can be done in the script and then comment out the _input_ line.
 ```Python
-# username = 'OgJAkFy8'  
-username = input("Enter the github username: ")  
+username = 'OgJAkFy8'  
+# username = input("Enter the github username: ")  
 ```
 
 - Run the program by pressing **F5** or **ALT+F** _Run_ 
