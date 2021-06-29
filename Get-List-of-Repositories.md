@@ -10,8 +10,15 @@ Get a list of the public repositories in a user's Github account.
   1. pyperclip
 
 ### Usage
-  Run the program 
+  Run the program by pressing **F5** or **ALT+F** _Run_
   Select the output format, based on the menu options.
+
+`>>> Enter the github username: OgJAkFy8`
+
+
+
+
+MArk up examples below
   - 1: 'Markdown Name w/Link' 
     - _EXAMPLE:_ [amazing](https://github.com/OgJAkFy8/amazing) 
   - 2: 'Project Name'
